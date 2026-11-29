@@ -1,49 +1,45 @@
 {
   "articles": 34,
-  "views": 60776,
+  "views": 60746,
   "comments": 24,
   "reactions": 272,
   "username": "gabrielkoo",
   "referrers": [
     {
       "domain": "google.com",
-      "count": 4600
+      "count": 5517
     },
     {
       "domain": "",
-      "count": 2765
-    },
-    {
-      "domain": "android.googlequicksearchbox",
-      "count": 334
-    },
-    {
-      "domain": "duckduckgo.com",
-      "count": 253
+      "count": 3099
     },
     {
       "domain": "dev.to",
-      "count": 186
-    },
-    {
-      "domain": "bing.com",
-      "count": 133
+      "count": 194
     },
     {
       "domain": "brave.com",
-      "count": 92
+      "count": 141
+    },
+    {
+      "domain": "perplexity.ai",
+      "count": 43
+    },
+    {
+      "domain": "claude.ai",
+      "count": 40
     },
     {
       "domain": "chatgpt.com",
-      "count": 32
+      "count": 40
     },
     {
-      "domain": "kagi.com",
-      "count": 30
+      "domain": "duckduckgo.com",
+      "count": 40
     },
     {
-      "domain": "ecosia.org",
-      "count": 30
+      "domain": "bing.com",
+      "count": 34
     },
     {
       "domain": "office.net",
@@ -58,67 +54,63 @@
       "count": 20
     },
     {
-      "domain": "daily.dev",
-      "count": 17
+      "domain": "ecosia.org",
+      "count": 20
     },
     {
       "domain": "com.slack",
       "count": 14
     },
     {
-      "domain": "perplexity.ai",
-      "count": 13
+      "domain": "linkedin.com",
+      "count": 12
     },
     {
-      "domain": "claude.ai",
-      "count": 12
+      "domain": "github.com",
+      "count": 11
+    },
+    {
+      "domain": "t.co",
+      "count": 10
     },
     {
       "domain": "tsecurity.de",
       "count": 10
     },
     {
-      "domain": "qwant.com",
+      "domain": "google.ru",
       "count": 10
     },
     {
-      "domain": "google.com.tw",
+      "domain": "yandex.com",
       "count": 10
     },
     {
-      "domain": "yandex.ru",
+      "domain": "google.cz",
       "count": 10
     },
     {
-      "domain": "raindrop.io",
+      "domain": "kagi.com",
       "count": 10
     },
     {
-      "domain": "substack.com",
-      "count": 4
+      "domain": "translate.goog",
+      "count": 10
     },
     {
-      "domain": "github.com",
-      "count": 3
-    },
-    {
-      "domain": "t.co",
-      "count": 2
-    },
-    {
-      "domain": "google.lk",
-      "count": 2
+      "domain": "android.googlequicksearchbox",
+      "count": 10
     },
     {
       "domain": "static.microsoft",
       "count": 2
     },
     {
-      "domain": "inoreader.com",
+      "domain": "bsky.app",
       "count": 1
     },
     {
-      "domain": "linkedin.com",
+      "domain": "instapaper.com",
       "count": 1
     }
   ],
@@ -9323,7 +9315,7 @@
     },
     {
       "date": "2026-11-24",
-      "views": 40,
+      "views": 10,
       "comments": 0,
       "reactions": 0
     },
@@ -9347,6 +9339,12 @@
     },
     {
       "date": "2026-11-28",
+      "views": 0,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-11-29",
       "views": 0,
       "comments": 0,
       "reactions": 0
