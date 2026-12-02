@@ -1,17 +1,17 @@
 {
   "title": "Drop-in Perplexity Sonar Replacement with AWS Bedrock Nova Grounding",
-  "views": 482,
+  "views": 512,
   "comments": 0,
   "reactions": 1,
   "org_username": "aws-builders",
   "referrers": [
     {
-      "domain": "google.com",
-      "count": 208
+      "domain": "",
+      "count": 222
     },
     {
-      "domain": "",
-      "count": 192
+      "domain": "google.com",
+      "count": 208
     },
     {
       "domain": "brave.com",
@@ -1737,7 +1737,13 @@
     },
     {
       "date": "2026-12-01",
-      "views": 0,
+      "views": 20,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-02",
+      "views": 10,
       "comments": 0,
       "reactions": 0
     }

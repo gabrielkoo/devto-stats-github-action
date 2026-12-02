@@ -1,8 +1,8 @@
 {
   "title": "Bedrock for AI Coding Tools: Mantle vs Gateway vs LiteLLM \u2014 A Decision Guide for AWS Credit Burners",
-  "views": 3751,
+  "views": 3753,
   "comments": 1,
-  "reactions": 5,
+  "reactions": 6,
   "org_username": "aws-builders",
   "referrers": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "domain": "dev.to",
-      "count": 82
+      "count": 84
     },
     {
       "domain": "bing.com",
@@ -1589,6 +1589,12 @@
     },
     {
       "date": "2026-12-01",
+      "views": 2,
+      "comments": 0,
+      "reactions": 1
+    },
+    {
+      "date": "2026-12-02",
       "views": 0,
       "comments": 0,
       "reactions": 0
