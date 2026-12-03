@@ -1,129 +1,137 @@
 {
   "articles": 34,
-  "views": 60878,
+  "views": 60888,
   "comments": 24,
   "reactions": 273,
   "username": "gabrielkoo",
   "referrers": [
     {
-      "domain": "google.com",
-      "count": 21466
+      "domain": "",
+      "count": 12408
     },
     {
-      "domain": "",
-      "count": 8935
+      "domain": "google.com",
+      "count": 9942
     },
     {
       "domain": "dev.to",
-      "count": 988
-    },
-    {
-      "domain": "duckduckgo.com",
-      "count": 864
-    },
-    {
-      "domain": "bing.com",
-      "count": 830
-    },
-    {
-      "domain": "android.googlequicksearchbox",
-      "count": 440
-    },
-    {
-      "domain": "brave.com",
-      "count": 390
-    },
-    {
-      "domain": "linkedin.com",
-      "count": 186
-    },
-    {
-      "domain": "perplexity.ai",
-      "count": 183
-    },
-    {
-      "domain": "chatgpt.com",
-      "count": 164
+      "count": 746
     },
     {
       "domain": "t.co",
-      "count": 161
+      "count": 630
     },
     {
-      "domain": "claude.ai",
-      "count": 132
+      "domain": "linkedin.com",
+      "count": 537
+    },
+    {
+      "domain": "duckduckgo.com",
+      "count": 382
+    },
+    {
+      "domain": "android.googlequicksearchbox",
+      "count": 343
+    },
+    {
+      "domain": "bing.com",
+      "count": 236
     },
     {
       "domain": "office.net",
-      "count": 131
+      "count": 231
     },
     {
-      "domain": "kagi.com",
-      "count": 130
-    },
-    {
-      "domain": "github.com",
-      "count": 110
-    },
-    {
-      "domain": "google.com.hk",
-      "count": 105
-    },
-    {
-      "domain": "ecosia.org",
-      "count": 90
+      "domain": "brave.com",
+      "count": 163
     },
     {
       "domain": "com.slack",
-      "count": 79
-    },
-    {
-      "domain": "linkedin.android",
-      "count": 62
-    },
-    {
-      "domain": "substack.com",
-      "count": 56
-    },
-    {
-      "domain": "yahoo.com",
-      "count": 38
+      "count": 145
     },
     {
       "domain": "facebook.com",
-      "count": 32
+      "count": 121
     },
     {
-      "domain": "aws-cloudsec.com",
-      "count": 32
-    },
-    {
-      "domain": "static.microsoft",
-      "count": 25
+      "domain": "mrugalski.pl",
+      "count": 113
     },
     {
       "domain": "tldrsec.com",
+      "count": 111
+    },
+    {
+      "domain": "claude.ai",
+      "count": 102
+    },
+    {
+      "domain": "linkedin.android",
+      "count": 81
+    },
+    {
+      "domain": "kagi.com",
+      "count": 70
+    },
+    {
+      "domain": "cloudseclist.com",
+      "count": 61
+    },
+    {
+      "domain": "chatgpt.com",
+      "count": 52
+    },
+    {
+      "domain": "github.com",
+      "count": 48
+    },
+    {
+      "domain": "android.gm",
+      "count": 41
+    },
+    {
+      "domain": "ecosia.org",
+      "count": 40
+    },
+    {
+      "domain": "google.com.hk",
+      "count": 30
+    },
+    {
+      "domain": "microsoft.com",
+      "count": 30
+    },
+    {
+      "domain": "github.io",
+      "count": 24
+    },
+    {
+      "domain": "substack.com",
       "count": 20
     },
     {
-      "domain": "google.co.uk",
+      "domain": "flipboard.com",
       "count": 20
+    },
+    {
+      "domain": "static.microsoft",
+      "count": 15
     },
     {
       "domain": "devpost.com",
       "count": 13
     },
     {
-      "domain": "bsky.app",
+      "domain": "perplexity.ai",
+      "count": 13
+    },
+    {
+      "domain": "maxwelldulin.com",
       "count": 11
     },
     {
-      "domain": "android.gm",
-      "count": 11
-    },
-    {
-      "domain": "awssecuritydigest.com",
-      "count": 11
+      "domain": "readysetcloud.io",
+      "count": 10
     },
     {
       "domain": "google.ch",
@@ -134,23 +142,7 @@
       "count": 10
     },
     {
-      "domain": "readysetcloud.io",
-      "count": 10
-    },
-    {
-      "domain": "github.io",
-      "count": 10
-    },
-    {
-      "domain": "googleusercontent.com",
-      "count": 10
-    },
-    {
-      "domain": "tistory.com",
-      "count": 10
-    },
-    {
-      "domain": "tsecurity.de",
+      "domain": "google.ru",
       "count": 10
     },
     {
@@ -166,55 +158,43 @@
       "count": 10
     },
     {
-      "domain": "offbynone.io",
-      "count": 10
-    },
-    {
-      "domain": "google.co.jp",
-      "count": 10
-    },
-    {
-      "domain": "google.co.kr",
-      "count": 10
-    },
-    {
-      "domain": "google.de",
-      "count": 10
-    },
-    {
-      "domain": "cloud.microsoft",
-      "count": 10
-    },
-    {
-      "domain": "raindrop.io",
-      "count": 10
-    },
-    {
-      "domain": "menlosecurity.com",
-      "count": 10
-    },
-    {
-      "domain": "google.ru",
-      "count": 10
+      "domain": "feishu.cn",
+      "count": 1
     },
     {
       "domain": "sre.news",
       "count": 1
     },
     {
-      "domain": "feishu.cn",
+      "domain": "jasondunn.com",
+      "count": 1
+    },
+    {
+      "domain": "msn.com",
+      "count": 1
+    },
+    {
+      "domain": "google.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "google.fr",
+      "count": 1
+    },
+    {
+      "domain": "inoreader.com",
+      "count": 1
+    },
+    {
+      "domain": "instapaper.com",
+      "count": 1
+    },
+    {
+      "domain": "phpweekly.com",
       "count": 1
     },
     {
       "domain": "forem.com",
-      "count": 1
-    },
-    {
-      "domain": "beachgeek.co.uk",
-      "count": 1
-    },
-    {
-      "domain": "jasondunn.com",
       "count": 1
     }
   ],
@@ -9389,7 +9369,7 @@
     },
     {
       "date": "2026-11-19",
-      "views": 32,
+      "views": 42,
       "comments": 0,
       "reactions": 0
     },
@@ -9419,7 +9399,7 @@
     },
     {
       "date": "2026-11-24",
-      "views": 30,
+      "views": 40,
       "comments": 0,
       "reactions": 0
     },
@@ -9467,7 +9447,13 @@
     },
     {
       "date": "2026-12-02",
-      "views": 40,
+      "views": 20,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-03",
+      "views": 10,
       "comments": 0,
       "reactions": 0
     }

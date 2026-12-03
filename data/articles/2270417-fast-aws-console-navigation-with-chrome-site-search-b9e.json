@@ -4,7 +4,28 @@
   "comments": 1,
   "reactions": 7,
   "org_username": "aws-builders",
-  "referrers": [],
+  "referrers": [
+    {
+      "domain": "",
+      "count": 105
+    },
+    {
+      "domain": "google.com",
+      "count": 45
+    },
+    {
+      "domain": "dev.to",
+      "count": 16
+    },
+    {
+      "domain": "brave.com",
+      "count": 10
+    },
+    {
+      "domain": "com.slack",
+      "count": 1
+    }
+  ],
   "breakdown": [
     {
       "date": "2025-02-11",
@@ -3956,12 +3977,6 @@
     },
     {
       "date": "2026-12-01",
-      "views": 0,
-      "comments": 0,
-      "reactions": 0
-    },
-    {
-      "date": "2026-12-02",
       "views": 0,
       "comments": 0,
       "reactions": 0
