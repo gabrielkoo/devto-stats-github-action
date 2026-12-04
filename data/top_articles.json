@@ -311,13 +311,13 @@
     {
       "slug": "drop-in-perplexity-sonar-replacement-with-aws-bedrock-nova-grounding-35o9",
       "title": "Drop-in Perplexity Sonar Replacement with AWS Bedrock Nova Grounding",
-      "views": 502,
+      "views": 482,
       "org_username": "aws-builders"
     },
     {
       "slug": "safeaws-checks-your-aws-cli-commands-before-they-are-run-3bjl",
       "title": "`safeaws` checks your AWS CLI commands before they are run",
-      "views": 446,
+      "views": 456,
       "org_username": "aws-builders"
     },
     {
@@ -371,7 +371,7 @@
     {
       "slug": "google-custom-search-shuts-down-in-2027-i-replaced-it-with-amazon-bedrock-agentcore-web-search-1ffj",
       "title": "Google Custom Search Shuts Down in 2027 \u2014 I Replaced It with Amazon Bedrock AgentCore Web Search",
-      "views": 143,
+      "views": 153,
       "org_username": "aws-builders"
     },
     {
