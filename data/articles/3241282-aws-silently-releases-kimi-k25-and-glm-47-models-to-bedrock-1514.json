@@ -1,6 +1,6 @@
 {
   "title": "AWS Silently Releases Kimi K2.5 and GLM 4.7 Models to Bedrock",
-  "views": 6320,
+  "views": 6330,
   "comments": 0,
   "reactions": 15,
   "org_username": "aws-builders",
@@ -11,7 +11,7 @@
     },
     {
       "domain": "",
-      "count": 1589
+      "count": 1599
     },
     {
       "domain": "android.googlequicksearchbox",
@@ -1875,6 +1875,12 @@
     },
     {
       "date": "2026-12-04",
+      "views": 10,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-05",
       "views": 0,
       "comments": 0,
       "reactions": 0
