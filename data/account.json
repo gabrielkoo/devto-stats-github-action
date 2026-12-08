@@ -1,52 +1,104 @@
 {
   "articles": 34,
-  "views": 60908,
+  "views": 60906,
   "comments": 24,
-  "reactions": 273,
+  "reactions": 272,
   "username": "gabrielkoo",
   "referrers": [
     {
-      "domain": "google.com",
-      "count": 5383
-    },
-    {
       "domain": "",
-      "count": 3520
+      "count": 9749
     },
     {
-      "domain": "dev.to",
-      "count": 235
+      "domain": "google.com",
+      "count": 4930
     },
     {
-      "domain": "brave.com",
-      "count": 141
-    },
-    {
-      "domain": "chatgpt.com",
-      "count": 50
-    },
-    {
-      "domain": "claude.ai",
-      "count": 50
-    },
-    {
-      "domain": "perplexity.ai",
-      "count": 45
-    },
-    {
-      "domain": "duckduckgo.com",
-      "count": 41
-    },
-    {
-      "domain": "bing.com",
-      "count": 34
+      "domain": "t.co",
+      "count": 599
     },
     {
       "domain": "linkedin.com",
-      "count": 28
+      "count": 514
+    },
+    {
+      "domain": "dev.to",
+      "count": 439
+    },
+    {
+      "domain": "android.googlequicksearchbox",
+      "count": 332
+    },
+    {
+      "domain": "duckduckgo.com",
+      "count": 302
+    },
+    {
+      "domain": "office.net",
+      "count": 192
     },
     {
       "domain": "facebook.com",
+      "count": 141
+    },
+    {
+      "domain": "com.slack",
+      "count": 135
+    },
+    {
+      "domain": "bing.com",
+      "count": 133
+    },
+    {
+      "domain": "mrugalski.pl",
+      "count": 113
+    },
+    {
+      "domain": "tldrsec.com",
+      "count": 111
+    },
+    {
+      "domain": "brave.com",
+      "count": 102
+    },
+    {
+      "domain": "linkedin.android",
+      "count": 81
+    },
+    {
+      "domain": "cloudseclist.com",
+      "count": 61
+    },
+    {
+      "domain": "android.gm",
+      "count": 40
+    },
+    {
+      "domain": "chatgpt.com",
+      "count": 32
+    },
+    {
+      "domain": "microsoft.com",
+      "count": 30
+    },
+    {
+      "domain": "kagi.com",
+      "count": 30
+    },
+    {
+      "domain": "ecosia.org",
+      "count": 30
+    },
+    {
+      "domain": "github.io",
+      "count": 24
+    },
+    {
+      "domain": "substack.com",
+      "count": 24
+    },
+    {
+      "domain": "flipboard.com",
       "count": 20
     },
     {
@@ -54,47 +106,35 @@
       "count": 20
     },
     {
-      "domain": "ecosia.org",
-      "count": 20
+      "domain": "github.com",
+      "count": 15
     },
     {
-      "domain": "android.googlequicksearchbox",
-      "count": 19
+      "domain": "perplexity.ai",
+      "count": 13
     },
     {
-      "domain": "daily.dev",
-      "count": 17
-    },
-    {
-      "domain": "com.slack",
-      "count": 16
-    },
-    {
-      "domain": "office.net",
+      "domain": "claude.ai",
       "count": 12
+    },
+    {
+      "domain": "maxwelldulin.com",
+      "count": 11
     },
     {
       "domain": "tsecurity.de",
       "count": 10
     },
     {
-      "domain": "google.ru",
+      "domain": "qwant.com",
       "count": 10
     },
     {
-      "domain": "yandex.com",
+      "domain": "google.com.tw",
       "count": 10
     },
     {
-      "domain": "google.cz",
-      "count": 10
-    },
-    {
-      "domain": "kagi.com",
-      "count": 10
-    },
-    {
-      "domain": "translate.goog",
+      "domain": "yandex.ru",
       "count": 10
     },
     {
@@ -102,24 +142,8 @@
       "count": 10
     },
     {
-      "domain": "substack.com",
-      "count": 4
-    },
-    {
-      "domain": "github.com",
-      "count": 3
-    },
-    {
-      "domain": "t.co",
+      "domain": "static.microsoft",
       "count": 2
-    },
-    {
-      "domain": "google.lk",
-      "count": 2
-    },
-    {
-      "domain": "inoreader.com",
-      "count": 1
     }
   ],
   "breakdown": [
@@ -9365,9 +9389,9 @@
     },
     {
       "date": "2026-12-01",
-      "views": 22,
+      "views": 20,
       "comments": 0,
-      "reactions": 1
+      "reactions": 0
     },
     {
       "date": "2026-12-02",
@@ -9401,6 +9425,12 @@
     },
     {
       "date": "2026-12-07",
+      "views": 0,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-08",
       "views": 0,
       "comments": 0,
       "reactions": 0
