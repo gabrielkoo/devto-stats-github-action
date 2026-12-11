@@ -1,128 +1,136 @@
 {
   "articles": 34,
-  "views": 60998,
+  "views": 61028,
   "comments": 24,
   "reactions": 273,
   "username": "gabrielkoo",
   "referrers": [
     {
-      "domain": "",
-      "count": 12543
+      "domain": "google.com",
+      "count": 18750
     },
     {
-      "domain": "google.com",
-      "count": 11219
+      "domain": "",
+      "count": 14435
     },
     {
       "domain": "dev.to",
-      "count": 830
+      "count": 1101
     },
     {
       "domain": "t.co",
-      "count": 609
-    },
-    {
-      "domain": "linkedin.com",
-      "count": 554
-    },
-    {
-      "domain": "duckduckgo.com",
-      "count": 534
-    },
-    {
-      "domain": "android.googlequicksearchbox",
-      "count": 350
+      "count": 640
     },
     {
       "domain": "bing.com",
-      "count": 298
+      "count": 637
+    },
+    {
+      "domain": "duckduckgo.com",
+      "count": 590
+    },
+    {
+      "domain": "linkedin.com",
+      "count": 537
+    },
+    {
+      "domain": "brave.com",
+      "count": 308
     },
     {
       "domain": "office.net",
       "count": 242
     },
     {
-      "domain": "brave.com",
-      "count": 203
+      "domain": "com.slack",
+      "count": 166
     },
     {
-      "domain": "com.slack",
-      "count": 158
+      "domain": "perplexity.ai",
+      "count": 133
     },
     {
       "domain": "facebook.com",
-      "count": 142
+      "count": 121
+    },
+    {
+      "domain": "chatgpt.com",
+      "count": 121
+    },
+    {
+      "domain": "android.googlequicksearchbox",
+      "count": 117
     },
     {
       "domain": "mrugalski.pl",
       "count": 113
     },
     {
-      "domain": "claude.ai",
-      "count": 112
-    },
-    {
       "domain": "tldrsec.com",
       "count": 111
     },
     {
-      "domain": "chatgpt.com",
-      "count": 93
-    },
-    {
-      "domain": "perplexity.ai",
-      "count": 86
-    },
-    {
-      "domain": "linkedin.android",
-      "count": 81
-    },
-    {
-      "domain": "github.com",
-      "count": 71
+      "domain": "claude.ai",
+      "count": 110
     },
     {
       "domain": "kagi.com",
-      "count": 70
+      "count": 100
+    },
+    {
+      "domain": "github.com",
+      "count": 91
+    },
+    {
+      "domain": "google.com.hk",
+      "count": 83
+    },
+    {
+      "domain": "linkedin.android",
+      "count": 82
     },
     {
       "domain": "cloudseclist.com",
       "count": 61
     },
     {
+      "domain": "substack.com",
+      "count": 59
+    },
+    {
       "domain": "ecosia.org",
       "count": 50
     },
     {
-      "domain": "google.com.hk",
-      "count": 42
-    },
-    {
       "domain": "android.gm",
-      "count": 40
-    },
-    {
-      "domain": "github.io",
-      "count": 34
+      "count": 41
     },
     {
       "domain": "microsoft.com",
       "count": 30
     },
     {
-      "domain": "substack.com",
+      "domain": "github.io",
       "count": 24
+    },
+    {
+      "domain": "yahoo.com",
+      "count": 24
+    },
+    {
+      "domain": "static.microsoft",
+      "count": 22
     },
     {
       "domain": "flipboard.com",
       "count": 20
     },
     {
-      "domain": "yahoo.com",
-      "count": 14
+      "domain": "google.ru",
+      "count": 20
     },
     {
-      "domain": "static.microsoft",
+      "domain": "devpost.com",
       "count": 13
     },
     {
@@ -130,39 +138,63 @@
       "count": 11
     },
     {
-      "domain": "google.ch",
+      "domain": "google.co.uk",
+      "count": 11
+    },
+    {
+      "domain": "readysetcloud.io",
       "count": 10
     },
     {
-      "domain": "duck.ai",
+      "domain": "tistory.com",
       "count": 10
     },
     {
-      "domain": "tsecurity.de",
+      "domain": "yandex.com",
       "count": 10
     },
     {
-      "domain": "qwant.com",
+      "domain": "google.cz",
       "count": 10
     },
     {
-      "domain": "google.com.tw",
+      "domain": "translate.goog",
       "count": 10
     },
     {
-      "domain": "yandex.ru",
+      "domain": "offbynone.io",
       "count": 10
     },
     {
-      "domain": "raindrop.io",
+      "domain": "google.co.jp",
       "count": 10
     },
     {
-      "domain": "sre.news",
+      "domain": "google.co.kr",
+      "count": 10
+    },
+    {
+      "domain": "google.de",
+      "count": 10
+    },
+    {
+      "domain": "cloud.microsoft",
+      "count": 10
+    },
+    {
+      "domain": "feishu.cn",
       "count": 1
     },
     {
-      "domain": "bsky.app",
+      "domain": "inoreader.com",
+      "count": 1
+    },
+    {
+      "domain": "phpweekly.com",
+      "count": 1
+    },
+    {
+      "domain": "forem.com",
       "count": 1
     },
     {
@@ -170,11 +202,11 @@
       "count": 1
     },
     {
-      "domain": "msn.com",
+      "domain": "jasondunn.com",
       "count": 1
     },
     {
-      "domain": "google.co.uk",
+      "domain": "msn.com",
       "count": 1
     },
     {
@@ -9443,7 +9475,7 @@
     },
     {
       "date": "2026-12-04",
-      "views": 30,
+      "views": 40,
       "comments": 0,
       "reactions": 0
     },
@@ -9467,7 +9499,7 @@
     },
     {
       "date": "2026-12-08",
-      "views": 0,
+      "views": 10,
       "comments": 0,
       "reactions": 0
     },
@@ -9479,6 +9511,12 @@
     },
     {
       "date": "2026-12-10",
+      "views": 10,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-11",
       "views": 0,
       "comments": 0,
       "reactions": 0

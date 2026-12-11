@@ -26,17 +26,17 @@ a:hover .bar { opacity: 0.9; }
 <text x="15" y="165" class="rank">#2</text>
 <a href="https://dev.to/aws-builders/use-amazon-bedrock-models-via-an-openai-api-compatible-serverless-endpoint-now-without-fixed-cost-5hf5" target="_blank">
 <text x="50" y="155" class="article-title">Use Amazon Bedrock Models with OpenAI SDKs with...</text>
-<rect x="50" y="160" width="308.73671782762693" height="40" fill="#2563eb" class="bar">
-<title>Use Amazon Bedrock Models with OpenAI SDKs with...: 7,845 views - Click to view article</title>
+<rect x="50" y="160" width="309.13026367571825" height="40" fill="#2563eb" class="bar">
+<title>Use Amazon Bedrock Models with OpenAI SDKs with...: 7,855 views - Click to view article</title>
 </rect>
-<text x="298.73671782762693" y="185" class="metric-value" fill="#ffffff">7,845 views</text>
+<text x="299.13026367571825" y="185" class="metric-value" fill="#ffffff">7,855 views</text>
 </a>
 <text x="15" y="245" class="rank">#3</text>
 <a href="https://dev.to/aws-builders/i-squeezed-my-1k-monthly-openclaw-api-bill-with-20month-in-aws-credits-heres-the-exact-setup-3gj4" target="_blank">
 <text x="50" y="235" class="article-title">I Squeezed My $1k Monthly OpenClaw API Bill wit...</text>
-<rect x="50" y="240" width="291.538764266037" height="40" fill="#2563eb" class="bar">
-<title>I Squeezed My $1k Monthly OpenClaw API Bill wit...: 7,408 views - Click to view article</title>
+<rect x="50" y="240" width="291.93231011412826" height="40" fill="#2563eb" class="bar">
+<title>I Squeezed My $1k Monthly OpenClaw API Bill wit...: 7,418 views - Click to view article</title>
 </rect>
-<text x="281.538764266037" y="265" class="metric-value" fill="#ffffff">7,408 views</text>
+<text x="281.93231011412826" y="265" class="metric-value" fill="#ffffff">7,418 views</text>
 </a>
 </svg>
