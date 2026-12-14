@@ -109,6 +109,12 @@
       "org_username": "aws-builders"
     },
     {
+      "slug": "granting-museai-aws-access-my-agent-has-its-own-iam-role-and-it-still-cant-deploy-c8k",
+      "title": "Granting Muse.ai AWS Access: My Agent Has Its Own IAM Role, and It Still Can't Deploy",
+      "reactions": 4,
+      "org_username": "aws-builders"
+    },
+    {
       "slug": "safeaws-checks-your-aws-cli-commands-before-they-are-run-3bjl",
       "title": "`safeaws` checks your AWS CLI commands before they are run",
       "reactions": 4,
@@ -221,7 +227,7 @@
     {
       "slug": "use-amazon-bedrock-models-via-an-openai-api-compatible-serverless-endpoint-now-without-fixed-cost-5hf5",
       "title": "Use Amazon Bedrock Models with OpenAI SDKs with a Serverless Proxy Endpoint - Without Fixed Cost!",
-      "views": 7845,
+      "views": 7855,
       "org_username": "aws-builders"
     },
     {
@@ -239,7 +245,7 @@
     {
       "slug": "aws-silently-releases-kimi-k25-and-glm-47-models-to-bedrock-1514",
       "title": "AWS Silently Releases Kimi K2.5 and GLM 4.7 Models to Bedrock",
-      "views": 6340,
+      "views": 6350,
       "org_username": "aws-builders"
     },
     {
@@ -333,15 +339,15 @@
       "org_username": "aws-builders"
     },
     {
-      "slug": "phantom-dns-query-to-gcp-vm-metadata-service-in-my-aws-workload-revealed-by-route-53-resolver-3c75",
-      "title": "Phantom DNS Query to GCP VM Metadata Service in My AWS Workload \ud83d\udc7b \u2014 Revealed by Route 53 Resolver Logging \ud83d\udd0d",
-      "views": 347,
-      "org_username": "aws-builders"
-    },
-    {
       "slug": "regain-access-to-amazon-q-cli-in-cloudshell-with-this-simple-trick-58m3",
       "title": "Regain access to Amazon Q CLI in CloudShell with This Simple Trick",
       "views": 339,
+      "org_username": "aws-builders"
+    },
+    {
+      "slug": "phantom-dns-query-to-gcp-vm-metadata-service-in-my-aws-workload-revealed-by-route-53-resolver-3c75",
+      "title": "Phantom DNS Query to GCP VM Metadata Service in My AWS Workload \ud83d\udc7b \u2014 Revealed by Route 53 Resolver Logging \ud83d\udd0d",
+      "views": 337,
       "org_username": "aws-builders"
     },
     {
@@ -389,7 +395,7 @@
     {
       "slug": "your-aws-role-cant-tell-a-human-from-an-agent-anymore-part-3-the-scp-backstop-59k0",
       "title": "Your AWS role can't tell a human from an agent anymore, part 3: the SCP backstop",
-      "views": 77,
+      "views": 78,
       "org_username": "aws-builders"
     },
     {
@@ -421,6 +427,12 @@
       "title": "Max Out Your OpenClaw with AWS Credits via Kiro and Nova Models",
       "views": 18,
       "org_username": "gabrielkoo"
+    },
+    {
+      "slug": "granting-museai-aws-access-my-agent-has-its-own-iam-role-and-it-still-cant-deploy-c8k",
+      "title": "Granting Muse.ai AWS Access: My Agent Has Its Own IAM Role, and It Still Can't Deploy",
+      "views": 12,
+      "org_username": "aws-builders"
     }
   ]
 }
