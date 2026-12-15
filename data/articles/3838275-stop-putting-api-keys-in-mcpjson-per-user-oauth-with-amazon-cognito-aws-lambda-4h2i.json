@@ -4,7 +4,16 @@
   "comments": 0,
   "reactions": 1,
   "org_username": "aws-builders",
-  "referrers": [],
+  "referrers": [
+    {
+      "domain": "",
+      "count": 73
+    },
+    {
+      "domain": "dev.to",
+      "count": 10
+    }
+  ],
   "breakdown": [
     {
       "date": "2026-06-07",
@@ -1136,6 +1145,24 @@
     },
     {
       "date": "2026-12-12",
+      "views": 0,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-13",
+      "views": 0,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-14",
+      "views": 0,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-15",
       "views": 0,
       "comments": 0,
       "reactions": 0
