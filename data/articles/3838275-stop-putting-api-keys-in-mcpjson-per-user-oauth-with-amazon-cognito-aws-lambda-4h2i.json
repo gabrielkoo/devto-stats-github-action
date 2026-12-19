@@ -4,16 +4,7 @@
   "comments": 0,
   "reactions": 1,
   "org_username": "aws-builders",
-  "referrers": [
-    {
-      "domain": "",
-      "count": 73
-    },
-    {
-      "domain": "dev.to",
-      "count": 10
-    }
-  ],
+  "referrers": [],
   "breakdown": [
     {
       "date": "2026-06-07",
@@ -1175,12 +1166,6 @@
     },
     {
       "date": "2026-12-17",
-      "views": 0,
-      "comments": 0,
-      "reactions": 0
-    },
-    {
-      "date": "2026-12-18",
       "views": 0,
       "comments": 0,
       "reactions": 0
