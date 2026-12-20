@@ -7,90 +7,98 @@
   "referrers": [
     {
       "domain": "google.com",
-      "count": 7552
+      "count": 18553
     },
     {
       "domain": "",
-      "count": 3258
+      "count": 8751
     },
     {
       "domain": "dev.to",
-      "count": 624
+      "count": 850
     },
     {
       "domain": "bing.com",
-      "count": 449
+      "count": 618
     },
     {
       "domain": "duckduckgo.com",
-      "count": 336
-    },
-    {
-      "domain": "linkedin.com",
-      "count": 145
-    },
-    {
-      "domain": "perplexity.ai",
-      "count": 130
+      "count": 521
     },
     {
       "domain": "brave.com",
-      "count": 124
+      "count": 318
+    },
+    {
+      "domain": "linkedin.com",
+      "count": 196
     },
     {
       "domain": "t.co",
-      "count": 121
+      "count": 153
     },
     {
-      "domain": "android.googlequicksearchbox",
-      "count": 118
+      "domain": "perplexity.ai",
+      "count": 144
     },
     {
       "domain": "chatgpt.com",
-      "count": 92
+      "count": 141
+    },
+    {
+      "domain": "android.googlequicksearchbox",
+      "count": 121
+    },
+    {
+      "domain": "claude.ai",
+      "count": 110
+    },
+    {
+      "domain": "office.net",
+      "count": 102
+    },
+    {
+      "domain": "kagi.com",
+      "count": 90
     },
     {
       "domain": "github.com",
       "count": 88
     },
     {
-      "domain": "claude.ai",
-      "count": 60
-    },
-    {
       "domain": "google.com.hk",
-      "count": 54
+      "count": 83
     },
     {
-      "domain": "substack.com",
-      "count": 49
+      "domain": "com.slack",
+      "count": 71
     },
     {
       "domain": "linkedin.android",
-      "count": 40
+      "count": 62
     },
     {
-      "domain": "office.net",
-      "count": 40
+      "domain": "ecosia.org",
+      "count": 60
     },
     {
-      "domain": "kagi.com",
-      "count": 40
-    },
-    {
-      "domain": "yahoo.com",
-      "count": 36
+      "domain": "substack.com",
+      "count": 56
     },
     {
       "domain": "aws-cloudsec.com",
       "count": 32
     },
     {
-      "domain": "com.slack",
-      "count": 31
+      "domain": "yahoo.com",
+      "count": 24
     },
     {
-      "domain": "tldrsec.com",
+      "domain": "static.microsoft",
+      "count": 22
+    },
+    {
+      "domain": "google.ru",
       "count": 20
     },
     {
@@ -98,23 +106,35 @@
       "count": 20
     },
     {
+      "domain": "tldrsec.com",
+      "count": 20
+    },
+    {
+      "domain": "daily.dev",
+      "count": 17
+    },
+    {
+      "domain": "devpost.com",
+      "count": 13
+    },
+    {
       "domain": "facebook.com",
-      "count": 12
+      "count": 11
     },
     {
       "domain": "awssecuritydigest.com",
       "count": 11
     },
     {
-      "domain": "bsky.app",
-      "count": 10
-    },
-    {
       "domain": "android.gm",
+      "count": 11
+    },
+    {
+      "domain": "raindrop.io",
       "count": 10
     },
     {
-      "domain": "googleusercontent.com",
+      "domain": "menlosecurity.com",
       "count": 10
     },
     {
@@ -138,12 +158,60 @@
       "count": 10
     },
     {
-      "domain": "ecosia.org",
+      "domain": "bsky.app",
       "count": 10
     },
     {
-      "domain": "github.io",
+      "domain": "googleusercontent.com",
       "count": 10
+    },
+    {
+      "domain": "tistory.com",
+      "count": 10
+    },
+    {
+      "domain": "readysetcloud.io",
+      "count": 10
+    },
+    {
+      "domain": "yandex.com",
+      "count": 10
+    },
+    {
+      "domain": "google.cz",
+      "count": 10
+    },
+    {
+      "domain": "translate.goog",
+      "count": 10
+    },
+    {
+      "domain": "forem.com",
+      "count": 2
+    },
+    {
+      "domain": "google.lk",
+      "count": 2
+    },
+    {
+      "domain": "jasondunn.com",
+      "count": 1
+    },
+    {
+      "domain": "beachgeek.co.uk",
+      "count": 1
+    },
+    {
+      "domain": "phpweekly.com",
+      "count": 1
+    },
+    {
+      "domain": "feishu.cn",
+      "count": 1
+    },
+    {
+      "domain": "inoreader.com",
+      "count": 1
     }
   ],
   "breakdown": [
@@ -9479,13 +9547,13 @@
     },
     {
       "date": "2026-12-16",
-      "views": 30,
+      "views": 40,
       "comments": 0,
       "reactions": 1
     },
     {
       "date": "2026-12-17",
-      "views": 10,
+      "views": 0,
       "comments": 0,
       "reactions": 0
     },
@@ -9497,6 +9565,12 @@
     },
     {
       "date": "2026-12-19",
+      "views": 0,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-20",
       "views": 0,
       "comments": 0,
       "reactions": 0
