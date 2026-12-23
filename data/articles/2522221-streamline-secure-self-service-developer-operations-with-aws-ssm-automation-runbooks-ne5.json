@@ -4,7 +4,28 @@
   "comments": 0,
   "reactions": 3,
   "org_username": "aws-builders",
-  "referrers": [],
+  "referrers": [
+    {
+      "domain": "google.com",
+      "count": 134
+    },
+    {
+      "domain": "",
+      "count": 115
+    },
+    {
+      "domain": "bing.com",
+      "count": 10
+    },
+    {
+      "domain": "dev.to",
+      "count": 6
+    },
+    {
+      "domain": "static.microsoft",
+      "count": 2
+    }
+  ],
   "breakdown": [
     {
       "date": "2025-05-26",
@@ -3434,6 +3455,36 @@
     },
     {
       "date": "2026-12-18",
+      "views": 0,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-19",
+      "views": 0,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-20",
+      "views": 0,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-21",
+      "views": 0,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-22",
+      "views": 0,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-23",
       "views": 0,
       "comments": 0,
       "reactions": 0
