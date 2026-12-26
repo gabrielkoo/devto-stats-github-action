@@ -1,6 +1,6 @@
 {
   "title": "I bought us-east-1.com: A Look at Security, DNS Traffic, and Protecting AWS Users",
-  "views": 10234,
+  "views": 10224,
   "comments": 5,
   "reactions": 54,
   "org_username": "aws-builders",
@@ -4725,12 +4725,6 @@
     {
       "date": "2026-12-22",
       "views": 20,
-      "comments": 0,
-      "reactions": 0
-    },
-    {
-      "date": "2026-12-23",
-      "views": 10,
       "comments": 0,
       "reactions": 0
     }

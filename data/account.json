@@ -1,40 +1,44 @@
 {
   "articles": 35,
-  "views": 61301,
+  "views": 61281,
   "comments": 24,
   "reactions": 280,
   "username": "gabrielkoo",
   "referrers": [
     {
       "domain": "google.com",
-      "count": 3102
+      "count": 3485
     },
     {
       "domain": "",
-      "count": 1545
+      "count": 1697
     },
     {
       "domain": "dev.to",
-      "count": 161
-    },
-    {
-      "domain": "brave.com",
-      "count": 101
-    },
-    {
-      "domain": "bing.com",
-      "count": 63
-    },
-    {
-      "domain": "claude.ai",
-      "count": 60
+      "count": 150
     },
     {
       "domain": "duckduckgo.com",
+      "count": 110
+    },
+    {
+      "domain": "brave.com",
+      "count": 71
+    },
+    {
+      "domain": "bing.com",
+      "count": 65
+    },
+    {
+      "domain": "linkedin.com",
       "count": 40
     },
     {
-      "domain": "t.co",
+      "domain": "claude.ai",
+      "count": 30
+    },
+    {
+      "domain": "office.net",
       "count": 20
     },
     {
@@ -42,28 +46,16 @@
       "count": 20
     },
     {
-      "domain": "office.net",
-      "count": 20
-    },
-    {
       "domain": "static.microsoft",
       "count": 13
     },
     {
+      "domain": "github.com",
+      "count": 11
+    },
+    {
       "domain": "com.slack",
-      "count": 12
-    },
-    {
-      "domain": "google.ru",
-      "count": 10
-    },
-    {
-      "domain": "google.com.hk",
-      "count": 10
-    },
-    {
-      "domain": "chatgpt.com",
-      "count": 10
+      "count": 11
     },
     {
       "domain": "google.ch",
@@ -78,15 +70,27 @@
       "count": 10
     },
     {
-      "domain": "jasondunn.com",
-      "count": 1
+      "domain": "chatgpt.com",
+      "count": 10
     },
     {
-      "domain": "sre.news",
+      "domain": "android.googlequicksearchbox",
+      "count": 6
+    },
+    {
+      "domain": "perplexity.ai",
+      "count": 2
+    },
+    {
+      "domain": "instapaper.com",
       "count": 1
     },
     {
       "domain": "bsky.app",
+      "count": 1
+    },
+    {
+      "domain": "sre.news",
       "count": 1
     }
   ],
@@ -9465,7 +9469,7 @@
     },
     {
       "date": "2026-12-23",
-      "views": 20,
+      "views": 0,
       "comments": 0,
       "reactions": 0
     },
@@ -9478,6 +9482,12 @@
     {
       "date": "2026-12-25",
       "views": 10,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-26",
+      "views": 0,
       "comments": 0,
       "reactions": 0
     }
