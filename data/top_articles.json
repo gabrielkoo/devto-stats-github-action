@@ -245,13 +245,13 @@
     {
       "slug": "aws-silently-releases-kimi-k25-and-glm-47-models-to-bedrock-1514",
       "title": "AWS Silently Releases Kimi K2.5 and GLM 4.7 Models to Bedrock",
-      "views": 6350,
+      "views": 6360,
       "org_username": "aws-builders"
     },
     {
       "slug": "bedrock-for-ai-coding-tools-mantle-vs-gateway-vs-litellm-a-decision-guide-for-aws-credit-burners-1h01",
       "title": "Bedrock for AI Coding Tools: Mantle vs Gateway vs LiteLLM \u2014 A Decision Guide for AWS Credit Burners",
-      "views": 3813,
+      "views": 3823,
       "org_username": "aws-builders"
     },
     {
@@ -419,7 +419,7 @@
     {
       "slug": "granting-museai-aws-access-my-agent-has-its-own-iam-role-and-it-still-cant-deploy-c8k",
       "title": "Granting Muse.ai AWS Access: My Agent Has Its Own IAM Role, and It Still Can't Deploy",
-      "views": 32,
+      "views": 42,
       "org_username": "aws-builders"
     },
     {

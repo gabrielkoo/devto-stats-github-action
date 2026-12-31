@@ -1,13 +1,13 @@
 {
   "title": "Granting Muse.ai AWS Access: My Agent Has Its Own IAM Role, and It Still Can't Deploy",
-  "views": 32,
+  "views": 42,
   "comments": 0,
   "reactions": 7,
   "org_username": "aws-builders",
   "referrers": [
     {
       "domain": "",
-      "count": 24
+      "count": 34
     },
     {
       "domain": "dev.to",
@@ -119,6 +119,12 @@
     },
     {
       "date": "2026-12-30",
+      "views": 10,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2026-12-31",
       "views": 0,
       "comments": 0,
       "reactions": 0
