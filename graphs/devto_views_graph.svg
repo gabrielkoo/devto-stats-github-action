@@ -13,7 +13,7 @@
 </defs>
 
 <text x="20" y="25" class="title">dev.to Article Activity - Views</text>
-<text x="20" y="45" class="subtitle">35 articles • 61,341 total views • 280 total reactions</text>
+<text x="20" y="45" class="subtitle">35 articles • 61,331 total views • 280 total reactions</text>
 
 <!-- Day labels -->
 <text x="10" y="80" class="day-label">Mon</text>
@@ -380,7 +380,7 @@
 <rect x="744" y="65" width="12" height="12" fill="#40c463" class="day" data-date="2026-12-20" data-level="2"><title>December 20, 2026: 10 views, 0 comments, 0 reactions</title></rect>
 <rect x="744" y="79" width="12" height="12" fill="#30a14e" class="day" data-date="2026-12-21" data-level="3"><title>December 21, 2026: 60 views, 0 comments, 0 reactions</title></rect>
 <rect x="744" y="93" width="12" height="12" fill="#30a14e" class="day" data-date="2026-12-22" data-level="3"><title>December 22, 2026: 30 views, 0 comments, 0 reactions</title></rect>
-<rect x="744" y="107" width="12" height="12" fill="#40c463" class="day" data-date="2026-12-23" data-level="2"><title>December 23, 2026: 20 views, 0 comments, 0 reactions</title></rect>
+<rect x="744" y="107" width="12" height="12" fill="#40c463" class="day" data-date="2026-12-23" data-level="2"><title>December 23, 2026: 10 views, 0 comments, 0 reactions</title></rect>
 <rect x="744" y="121" width="12" height="12" fill="#40c463" class="day" data-date="2026-12-24" data-level="2"><title>December 24, 2026: 10 views, 0 comments, 0 reactions</title></rect>
 <rect x="744" y="135" width="12" height="12" fill="#40c463" class="day" data-date="2026-12-25" data-level="2"><title>December 25, 2026: 10 views, 0 comments, 0 reactions</title></rect>
 <rect x="744" y="149" width="12" height="12" fill="#ebedf0" class="day" data-date="2026-12-26" data-level="0"><title>December 26, 2026: 0 views, 0 comments, 0 reactions</title></rect>
@@ -389,9 +389,10 @@
 <rect x="758" y="93" width="12" height="12" fill="#ebedf0" class="day" data-date="2026-12-29" data-level="0"><title>December 29, 2026: 0 views, 0 comments, 0 reactions</title></rect>
 <rect x="758" y="107" width="12" height="12" fill="#40c463" class="day" data-date="2026-12-30" data-level="2"><title>December 30, 2026: 10 views, 0 comments, 0 reactions</title></rect>
 <rect x="758" y="121" width="12" height="12" fill="#ebedf0" class="day" data-date="2026-12-31" data-level="0"><title>December 31, 2026: 0 views, 0 comments, 0 reactions</title></rect>
+<rect x="758" y="135" width="12" height="12" fill="#ebedf0" class="day" data-date="2027-01-01" data-level="0"><title>January 01, 2027: 0 views, 0 comments, 0 reactions</title></rect>
 
 <!-- Month labels -->
-<text x="30" y="60" class="month-label">Jan</text>
+<text x="758" y="60" class="month-label">Jan</text>
 <text x="100" y="60" class="month-label">Feb</text>
 <text x="156" y="60" class="month-label">Mar</text>
 <text x="212" y="60" class="month-label">Apr</text>
