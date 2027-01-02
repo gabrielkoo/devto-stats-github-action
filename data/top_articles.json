@@ -139,6 +139,12 @@
       "org_username": "gabrielkoo"
     },
     {
+      "slug": "from-64-days-to-8-open-models-are-reaching-amazon-bedrock-faster-1ej3",
+      "title": "From 64 Days to 8: Open Models Are Reaching Amazon Bedrock Faster",
+      "reactions": 2,
+      "org_username": "aws-builders"
+    },
+    {
       "slug": "i-used-cloudflares-app-library-to-map-every-ai-services-domains-and-why-networking-still-matters-2and",
       "title": "Why I Split-Tunnel My VPN for AI Services \u2014 and Let Cloudflare's Application Library Pick the Domains",
       "reactions": 2,
@@ -263,7 +269,7 @@
     {
       "slug": "why-i-built-a-web-ui-for-amazon-q-developer-cli-and-how-i-vibe-coded-it-54d6",
       "title": "Why I Built a Web UI for Amazon Q Developer CLI (And How I Vibe-Coded It)",
-      "views": 2314,
+      "views": 2324,
       "org_username": "aws-builders"
     },
     {
@@ -353,7 +359,7 @@
     {
       "slug": "streamline-secure-self-service-developer-operations-with-aws-ssm-automation-runbooks-ne5",
       "title": "\ud83d\ude80 Streamline Secure, Self\u2011Service Developer Operations with AWS SSM Automation Runbooks \ud83c\udf89",
-      "views": 254,
+      "views": 264,
       "org_username": "aws-builders"
     },
     {
@@ -361,6 +367,12 @@
       "title": "Your Next Resume Could be More Than a PDF \u2014 Say NotebookLM",
       "views": 249,
       "org_username": "gabrielkoo"
+    },
+    {
+      "slug": "google-custom-search-shuts-down-in-2027-i-replaced-it-with-amazon-bedrock-agentcore-web-search-1ffj",
+      "title": "Google Custom Search Shuts Down in 2027 \u2014 I Replaced It with Amazon Bedrock AgentCore Web Search",
+      "views": 183,
+      "org_username": "aws-builders"
     },
     {
       "slug": "building-a-plasma-sword-fighter-game-with-amazon-q-cli-279g",
@@ -372,12 +384,6 @@
       "slug": "fast-aws-console-navigation-with-chrome-site-search-b9e",
       "title": "Faster AWS Console Navigation with Chrome Site Search",
       "views": 177,
-      "org_username": "aws-builders"
-    },
-    {
-      "slug": "google-custom-search-shuts-down-in-2027-i-replaced-it-with-amazon-bedrock-agentcore-web-search-1ffj",
-      "title": "Google Custom Search Shuts Down in 2027 \u2014 I Replaced It with Amazon Bedrock AgentCore Web Search",
-      "views": 173,
       "org_username": "aws-builders"
     },
     {
@@ -433,6 +439,12 @@
       "title": "Max Out Your OpenClaw with AWS Credits via Kiro and Nova Models",
       "views": 18,
       "org_username": "gabrielkoo"
+    },
+    {
+      "slug": "from-64-days-to-8-open-models-are-reaching-amazon-bedrock-faster-1ej3",
+      "title": "From 64 Days to 8: Open Models Are Reaching Amazon Bedrock Faster",
+      "views": 10,
+      "org_username": "aws-builders"
     }
   ]
 }

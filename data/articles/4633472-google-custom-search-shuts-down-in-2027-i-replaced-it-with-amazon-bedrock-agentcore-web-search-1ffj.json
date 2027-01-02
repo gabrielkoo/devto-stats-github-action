@@ -1,13 +1,13 @@
 {
   "title": "Google Custom Search Shuts Down in 2027 \u2014 I Replaced It with Amazon Bedrock AgentCore Web Search",
-  "views": 173,
+  "views": 183,
   "comments": 0,
   "reactions": 0,
   "org_username": "aws-builders",
   "referrers": [
     {
       "domain": "",
-      "count": 132
+      "count": 142
     },
     {
       "domain": "google.com",
@@ -688,6 +688,12 @@
     {
       "date": "2027-01-01",
       "views": 0,
+      "comments": 0,
+      "reactions": 0
+    },
+    {
+      "date": "2027-01-02",
+      "views": 10,
       "comments": 0,
       "reactions": 0
     }
